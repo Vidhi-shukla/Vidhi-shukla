@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Vidhi Shukla 👋
 
-<!--
-**Vidhi-shukla/Vidhi-shukla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💼 Data Analyst | Power BI Enthusiast
 
-Here are some ideas to get you started:
+I specialize in building interactive dashboards and transforming data into meaningful business insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔧 Skills
+
+* Power BI
+* DAX
+* Data Visualization
+* Dashboard Design
+* Data Analysis
+
+---
+
+## 📊 Featured Projects
+
+### 🔹 HR Attrition Dashboard
+
+* Analyzed employee attrition using Power BI
+* Explored patterns across salary, age, department, and gender
+
+### 🔹 Sales Performance Dashboard
+
+* Analyzed sales trends, regional performance, and product insights
+* Built KPI-driven dashboard for business decision-making
+
+---
+
+## 🚀 What I’m Working On
+
+* Improving dashboard storytelling
+* Building advanced Power BI projects
+
+---
+
+## 📫 Connect with me
+
+* LinkedIn: https://www.linkedin.com/in/vidhi-shukla-377268245?utm_source=share_via&utm_content=profile&utm_medium=member_android
+
